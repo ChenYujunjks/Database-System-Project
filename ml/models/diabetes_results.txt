@@ -1,0 +1,20 @@
+Diabetes Results
+==================================================
+
+Dataset: 768 samples
+Train: 614, Test: 154
+
+Logistic Regression:
+  Accuracy: 0.7143
+  ROC AUC: 0.8230
+
+Random Forest:
+  Accuracy: 0.7597
+  ROC AUC: 0.8167
+
+Top Features:
+  Glucose: 0.2884
+  BMI: 0.1680
+  DiabetesPedigreeFunction: 0.1210
+  Age: 0.1209
+  Pregnancies: 0.0830
