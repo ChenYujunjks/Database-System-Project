@@ -1,5 +1,5 @@
 This repository contains the implementation artifacts for
-CSCI-GA.2433 Database Systems – Project Part IV.
+NYU Courant CSCI-GA.2433 Database Systems – Project Part IV.
 
 The project demonstrates an end-to-end, data-driven insurance
 analytics application integrating:
